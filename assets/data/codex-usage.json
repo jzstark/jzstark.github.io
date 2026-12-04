@@ -5,12 +5,12 @@
     "name": "Codex account usage",
     "url": "https://learn.chatgpt.com/docs/app-server#7-token-usage-chatgpt"
   },
-  "updated_at": "2026-12-03T08:04:20Z",
+  "updated_at": "2026-12-04T08:02:20Z",
   "summary": {
-    "lifetimeTokens": 9363201658,
+    "lifetimeTokens": 9424677907,
     "peakDailyTokens": 339455959,
-    "currentStreakDays": 52,
-    "longestStreakDays": 52
+    "currentStreakDays": 54,
+    "longestStreakDays": 54
   },
   "days": [
     {
@@ -708,6 +708,14 @@
     {
       "date": "2026-12-01",
       "tokens": 59635953
+    },
+    {
+      "date": "2026-12-02",
+      "tokens": 25032855
+    },
+    {
+      "date": "2026-12-03",
+      "tokens": 37285985
     }
   ]
 }
